@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perhitungan Distribusi Probabilitas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Perhitungan Distribusi Probabilitas</h1>
+
+  <div class="kotak">
+    <h2>Menu</h2>
+    <b>Diskrit:</b>
+    <button onclick="pilih('binomial')">Binomial</button>
+    <button onclick="pilih('hipergeometrik')">Hipergeometrik</button>
+    <button onclick="pilih('geometrik')">Geometrik</button>
+    <button onclick="pilih('poisson')">Poisson</button>
+    <br><br>
+    <b>Kontinu:</b>
+    <button onclick="pilih('uniform')">Uniform</button>
+    <button onclick="pilih('normal')">Normal</button>
+    <button onclick="pilih('gamma')">Gamma</button>
+    <button onclick="pilih('beta')">Beta</button>
+  </div>
+
+  <div class="kotak">
+    <h2 id="judul"></h2>
+    <p id="keterangan"></p>
+    <div id="input"></div>
+    Yang dicari: <select id="jenis" onchange="buatInputX(); hitung(false)"></select>
+    <div id="inputX"></div>
+    <button onclick="hitung(true)">Hitung</button>
+    <p id="error"></p>
+  </div>
+
+  <div class="kotak">
+    <h2>Video Perhitungan</h2>
+    <canvas id="video" width="640" height="360"></canvas><br>
+    <button id="tombolPutar" onclick="putar()">Putar</button>
+    <button onclick="ulang()">Ulang</button>
+    <input type="range" id="geser" min="0" max="1000" value="0" oninput="geserVideo()">
+  </div>
+
+  <div class="kotak">
+    <h2>Rumus</h2>
+    <p id="rumus"></p>
+    <h2>Hasil</h2>
+    <p id="hasil"></p>
+    <h2>Langkah Penyelesaian</h2>
+    <ol id="langkah"></ol>
+  </div>
+
+  <div class="kotak">
+    <h2>Diagram dan Simulasi</h2>
+    <canvas id="grafik" width="640" height="300"></canvas><br>
+    <button id="tombolSim" onclick="simulasi()">Jalankan Simulasi</button>
+    <p id="infoSim"></p>
+    <div id="tabel"></div>
+  </div>
+
+  <div class="kotak">
+    <h2>Rangkuman dan Soal Studi Kasus (AI)</h2>
+    <button id="tombolAI" onclick="buatSoal()">Buat dengan AI</button>
+    <div id="hasilAI"></div>
+  </div>
+
+  <script src="rumus.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  width: 95%;
+  max-width: 700px;
+  margin: auto;
+}
+
+.kotak {
+  border: 1px solid black;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+canvas {
+  border: 1px solid black;
+  width: 100%;
+}

@@ -1,0 +1,4 @@
+{
+  "type": "module",
+  "scripts": { "start": "node --env-file=.env local.js", "test": "node test.js" }
+}
